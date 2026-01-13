@@ -1,0 +1,13 @@
+{
+  "name": "@sovereignpay/config",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "echo \"build:config\"",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier . --write",
+    "test": "echo \"test:config\""
+  }
+}
