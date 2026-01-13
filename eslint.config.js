@@ -3,7 +3,15 @@ import tseslint from 'typescript-eslint';
 
 export default [
   {
-    ignores: ['**/node_modules/**', '**/dist/**', '**/build/**', '**/.next/**'],
+    ignores: [
+      '**/node_modules/**',
+      '**/dist/**',
+      '**/build/**',
+      '**/.next/**',
+      '**/*.config.cjs',
+      '**/*.config.js',
+      '**/.husky/**',
+    ],
   },
 
   js.configs.recommended,
